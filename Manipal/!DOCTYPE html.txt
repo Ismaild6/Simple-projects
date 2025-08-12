@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Guest Hospital Dashboard</title>
+</head>
+<body>
+
+  <div class="guest-dashboard">
+
+    <!-- Sidebar -->
+    <aside>
+      <div class="sidebar-profile">
+        <img src="https://via.placeholder.com/80" alt="Guest Profile" />
+        <h3>Guest User</h3>
+        <p>Viewing as Guest</p>
+      </div>
+
+      <nav>
+        <ul>
+          <li>Dashboard</li>
+          <li>Departments</li>
+          <li>Doctors</li>
+          <li>Appointments</li>
+          <li>Contact</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+      <header>
+        <h1>Hospital Guest Dashboard</h1>
+      </header>
+
+      <!-- Top Cards -->
+      <section>
+        <div>
+          <h3>Patients Today</h3>
+          <p>250</p>
+        </div>
+        <div>
+          <h3>Avg. Waiting Time</h3>
+          <p>20 mins</p>
+        </div>
+        <div>
+          <h3>Available Doctors</h3>
+          <p>48</p>
+        </div>
+        <div>
+          <h3>Appointments Booked</h3>
+          <p>320</p>
+        </div>
+      </section>
+
+      <!-- Department Cards -->
+      <section>
+        <div>
+          <h4>Cardiology</h4>
+          <p>15 Doctors</p>
+        </div>
+        <div>
+          <h4>Neurology</h4>
+          <p>10 Doctors</p>
+        </div>
+        <div>
+          <h4>Orthopedics</h4>
+          <p>8 Doctors</p>
+        </div>
+        <div>
+          <h4>Pediatrics</h4>
+          <p>12 Doctors</p>
+        </div>
+      </section>
+
+      <!-- Chart Placeholder -->
+      <section>
+        <h2>Patient Visits Overview</h2>
+        <div>
+          <p>[Chart Placeholder]</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>
+
